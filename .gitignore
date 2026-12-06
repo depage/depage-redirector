@@ -1,0 +1,10 @@
+/vendor/
+/.phpunit.cache/
+/Tests/.phpunit.cache/
+/.php-cs-fixer.cache
+.DS_Store
+_vimsession.vis
+
+# doxygen theme and generated documentation
+/Docs/depage-docu/
+/Docs/html/
